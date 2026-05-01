@@ -1,0 +1,585 @@
+fileFormatVersion: 2
+guid: f64f8f3e74d838342a71682290abcd8f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6610802490810478768
+    second: ironclad_0
+  - first:
+      213: -147339675914656943
+    second: ironclad_1
+  - first:
+      213: -3701747418476604702
+    second: ironclad_2
+  - first:
+      213: -1268106275790993660
+    second: ironclad_3
+  - first:
+      213: 1957076148476590885
+    second: ironclad_4
+  - first:
+      213: -3925049284794968617
+    second: ironclad_5
+  - first:
+      213: 6206827420104245558
+    second: ironclad_6
+  - first:
+      213: -4607356913591804325
+    second: ironclad_7
+  - first:
+      213: 2448737807733153879
+    second: ironclad_8
+  - first:
+      213: -6747951589795441619
+    second: ironclad_9
+  - first:
+      213: 3619256205177467748
+    second: ironclad_10
+  - first:
+      213: -5126338844174160041
+    second: ironclad_11
+  - first:
+      213: -3483307598269451847
+    second: ironclad_12
+  - first:
+      213: 8448697349835019998
+    second: ironclad_13
+  - first:
+      213: -3829093939336305502
+    second: ironclad_14
+  - first:
+      213: 6717068308664773625
+    second: ironclad_15
+  - first:
+      213: -6842213904737038169
+    second: ironclad_16
+  - first:
+      213: 2140164417313313966
+    second: ironclad_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ironclad_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 89
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b0b60107d94ebb50800000000000000
+      internalID: 6610802490810478768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ironclad_1
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 89
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15329cb685b84fdf0800000000000000
+      internalID: -147339675914656943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ironclad_2
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 89
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e29b79e550c0acc0800000000000000
+      internalID: -3701747418476604702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ironclad_3
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 89
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407c8069f08c66ee0800000000000000
+      internalID: -1268106275790993660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ironclad_4
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 89
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b3654536ee82b10800000000000000
+      internalID: 1957076148476590885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ironclad_5
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 88
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d515e5a87c6789c0800000000000000
+      internalID: -3925049284794968617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ironclad_6
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 71
+        width: 38
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 631c77547a4132650800000000000000
+      internalID: 6206827420104245558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ironclad_7
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 71
+        width: 44
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e9be34c416f00c0800000000000000
+      internalID: -4607356913591804325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ironclad_8
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 71
+        width: 29
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 750e00aef0aabf120800000000000000
+      internalID: 2448737807733153879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ironclad_9
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 71
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d24d5b008c57a52a0800000000000000
+      internalID: -6747951589795441619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ironclad_10
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 71
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4633bbcc75e2a3230800000000000000
+      internalID: 3619256205177467748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ironclad_11
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 3
+        width: 94
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75f66b25bf59bd8b0800000000000000
+      internalID: -5126338844174160041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ironclad_12
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 56
+        width: 61
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b1fab9d13ec8afc0800000000000000
+      internalID: -3483307598269451847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ironclad_13
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 3
+        width: 130
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed653bff97dcf3570800000000000000
+      internalID: 8448697349835019998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ironclad_14
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 40
+        width: 240
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4224e79535cdac0800000000000000
+      internalID: -3829093939336305502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ironclad_15
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 40
+        width: 49
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb6ff5c902d73d50800000000000000
+      internalID: 6717068308664773625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ironclad_16
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 3
+        width: 65
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a019ea84b29b01a0800000000000000
+      internalID: -6842213904737038169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ironclad_17
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 3
+        width: 304
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea414eec23463bd10800000000000000
+      internalID: 2140164417313313966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ironclad_0: 6610802490810478768
+      ironclad_1: -147339675914656943
+      ironclad_10: 3619256205177467748
+      ironclad_11: -5126338844174160041
+      ironclad_12: -3483307598269451847
+      ironclad_13: 8448697349835019998
+      ironclad_14: -3829093939336305502
+      ironclad_15: 6717068308664773625
+      ironclad_16: -6842213904737038169
+      ironclad_17: 2140164417313313966
+      ironclad_2: -3701747418476604702
+      ironclad_3: -1268106275790993660
+      ironclad_4: 1957076148476590885
+      ironclad_5: -3925049284794968617
+      ironclad_6: 6206827420104245558
+      ironclad_7: -4607356913591804325
+      ironclad_8: 2448737807733153879
+      ironclad_9: -6747951589795441619
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,30 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/USS/GamePlay.uss?fileID=7433441132597879392&amp;guid=d121f90847e728b4d9fba464716bd6d1&amp;type=3#GamePlay" />
+    <ui:VisualElement name="Base" picking-mode="Ignore" style="flex-grow: 1;">
+        <ui:VisualElement name="Top" picking-mode="Ignore" style="flex-grow: 0; background-image: url(&quot;project://database/Assets/Art/topanel/bar.png?fileID=2800000&amp;guid=9b865ab5aba3a1747ad8d28ad62c1d51&amp;type=3#bar&quot;); -unity-background-scale-mode: scale-to-fit; height: 130px;" />
+        <ui:VisualElement name="VisualElement" picking-mode="Ignore" style="flex-grow: 1; position: absolute; height: 144px; width: 159px; top: auto; left: 120px; bottom: 120px;">
+            <ui:VisualElement name="energy" picking-mode="Ignore" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Art/topanel/layer6.png?fileID=2800000&amp;guid=264fe109f7685184ca79985dea8b4713&amp;type=3#layer6&quot;); -unity-background-scale-mode: scale-to-fit;">
+                <ui:VisualElement name="energy" picking-mode="Ignore" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Art/topanel/layer1.png?fileID=2800000&amp;guid=91a2b0140f13bb04e84f7f1ce456090d&amp;type=3#layer1&quot;); -unity-background-scale-mode: scale-to-fit;">
+                    <ui:VisualElement name="energy" picking-mode="Ignore" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Art/topanel/layer2.png?fileID=2800000&amp;guid=38f96285b70d4fe4184546a6730b3f20&amp;type=3#layer2&quot;); -unity-background-scale-mode: scale-to-fit; justify-content: center;">
+                        <ui:Label text="4" name="energyAmount" picking-mode="Ignore" double-click-selects-word="false" triple-click-selects-line="false" display-tooltip-when-elided="false" style="flex-direction: column; -unity-text-align: middle-right; font-size: 46px; right: 60px;" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="CardDeck" picking-mode="Ignore" style="flex-grow: 1; position: absolute; height: 100px; top: auto; width: 108px; left: 15px; bottom: 15px;">
+            <ui:VisualElement name="CardDeck" picking-mode="Ignore" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Art/topanel/Deck%201.png?fileID=2800000&amp;guid=5d68a2981d7c05545aae0c3c31e86bff&amp;type=3#Deck 1&quot;);">
+                <ui:VisualElement name="CardDeck" picking-mode="Ignore" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Art/topanel/countCircle.png?fileID=2800000&amp;guid=748b93cbc7e01ea4a8c8bbf20b35d603&amp;type=3#countCircle&quot;); right: -30px; bottom: -20px; justify-content: center;">
+                    <ui:Label text="4&#10;" name="carddeckamount" picking-mode="Ignore" double-click-selects-word="false" triple-click-selects-line="false" display-tooltip-when-elided="false" style="-unity-text-align: middle-right; font-size: 28px; left: -40px; color: rgb(255, 252, 252);" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="DisCardDeck" picking-mode="Ignore" style="flex-grow: 1; position: absolute; height: 100px; top: auto; width: 108px; left: auto; bottom: 15px; right: 15px;">
+            <ui:VisualElement name="DisCardDeck" picking-mode="Ignore" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Art/topanel/base.png?fileID=2800000&amp;guid=253bd6a34bb6a284cbf4043c2b30f224&amp;type=3#base&quot;);">
+                <ui:VisualElement name="DisCardDeck" picking-mode="Ignore" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/Art/topanel/countCircle.png?fileID=2800000&amp;guid=748b93cbc7e01ea4a8c8bbf20b35d603&amp;type=3#countCircle&quot;); right: 30px; bottom: -20px; justify-content: center;">
+                    <ui:Label text="4&#10;" name="discarddeckamount" picking-mode="Ignore" double-click-selects-word="false" triple-click-selects-line="false" display-tooltip-when-elided="false" style="-unity-text-align: middle-right; font-size: 28px; left: -40px; color: rgb(255, 252, 252);" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:Button text="结束回合&#10;" name="EndTurn" class="turnbutton" style="position: absolute; background-image: url(&quot;project://database/Assets/Son%20of%20bitch/UI%20Elements/Button.png?fileID=2800000&amp;guid=1547f1fe317e34067b4317cb769df353&amp;type=3#Button&quot;); background-color: rgba(188, 188, 188, 0); top: 881px; left: 1615px; height: 79px; width: 157px; transition-duration: 0.2s; transition-timing-function: ease-out-back;" />
+    </ui:VisualElement>
+</ui:UXML>

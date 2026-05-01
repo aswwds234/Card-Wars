@@ -1,0 +1,21 @@
+.unity-progress-bar__container{
+    height:30px;
+    min-height:30px;
+}
+
+.unity-progress-bar__progress{
+    height:22px;
+    border-radius:7px;
+    margin:2px;
+    background-color:rgb(235, 52, 52);
+    transition:right 0.5s ease-out-circ;
+}
+
+.unity-progress-bar__background{
+    margin:0px;
+    background-color:rgba(0,0,0,0.4);
+    border-radius:10px;
+    border-color:black;
+    border-width:2px;
+    border-radius:10px;
+}

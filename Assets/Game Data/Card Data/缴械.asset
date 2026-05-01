@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fbe67f1a5905eb45874a02d938dea66, type: 3}
+  m_Name: "\u7F34\u68B0"
+  m_EditorClassIdentifier: 
+  cardName: "\u7F34\u68B0"
+  cardImage: {fileID: 3551854905993185965, guid: d06dd0209d2faec4cbdfa9c1172e7e2a, type: 3}
+  cost: 1
+  cardType: 1
+  description: "\u4F7F\u654C\u4EBA\u5931\u53BB\u4E24\u70B9\u529B\u91CF"
+  effects:
+  - {fileID: 11400000, guid: 82e9a2c5bdc68724d9a6b43d8f1507e7, type: 2}

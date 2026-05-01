@@ -1,0 +1,14 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/USS/HealthBar.uss?fileID=7433441132597879392&amp;guid=c7da27cc8b74d2848ada214b0356f18a&amp;type=3#HealthBar" />
+    <ui:ProgressBar value="67.5" title="40/60" name="HealthBar" style="position: absolute; width: 300px; left: -150px; top: -20px;">
+        <ui:VisualElement name="Defense" style="flex-grow: 1; cursor: initial; position: absolute; height: 50px; width: 50px; background-image: url(&quot;project://database/Assets/Son%20of%20bitch/Intents/panel_defense_green.png?fileID=2800000&amp;guid=ee42ae6b2be584cdb94479582452c861&amp;type=3#panel_defense_green&quot;); -unity-background-scale-mode: scale-to-fit; top: -10px; left: -50px; align-self: center; justify-content: center; display: none;">
+            <ui:Label text="10" name="DefenseAmount" style="align-items: center; -unity-text-align: middle-center; font-size: 16px; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; display: flex;" />
+        </ui:VisualElement>
+        <ui:VisualElement name="Buff" style="flex-grow: 1; cursor: initial; position: absolute; height: 50px; width: 50px; background-image: url(&quot;project://database/Assets/Son%20of%20bitch/Intents/buff_attack_up.png?fileID=2800000&amp;guid=810448b82870c45058f8b2de5423274a&amp;type=3#buff_attack_up&quot;); -unity-background-scale-mode: scale-to-fit; top: -13px; left: auto; align-self: center; justify-content: center; display: flex; right: -50px;">
+            <ui:Label text="10" name="Buffround" style="align-items: center; -unity-text-align: middle-center; font-size: 16px; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; display: flex; position: absolute; right: -8px; top: 17px;" />
+        </ui:VisualElement>
+        <ui:VisualElement name="Intent" style="flex-grow: 1; cursor: initial; position: absolute; height: 50px; width: 50px; background-image: url(&quot;project://database/Assets/Son%20of%20bitch/Intents/buff_defense.png?fileID=2800000&amp;guid=e60462361db3140c59c13b7122a2106c&amp;type=3#buff_defense&quot;); -unity-background-scale-mode: scale-to-fit; top: -53px; left: auto; align-self: center; justify-content: center; display: flex; right: 121px;">
+            <ui:Label text="10" name="IntentAmount" style="align-items: center; -unity-text-align: middle-center; font-size: 16px; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; display: flex; position: absolute; right: -8px; top: 17px;" />
+        </ui:VisualElement>
+    </ui:ProgressBar>
+</ui:UXML>
